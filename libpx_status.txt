@@ -1,0 +1,74 @@
+constructor: libpx loaded, pid=17077
+InstallThread waiting for eglSwapBuffers...
+Gui Started (eglSwapBuffers=0x7cbea67310)
+[step1] WorkerMain entered
+constructor: libpx loaded, pid=17168
+InstallThread waiting for eglSwapBuffers...
+Gui Started (eglSwapBuffers=0x7cbea67310)
+[step1] WorkerMain entered
+constructor: libpx loaded, pid=17706
+InstallThread waiting for eglSwapBuffers...
+Gui Started (eglSwapBuffers=0x7cbea67310)
+[step1] WorkerMain entered
+resolver: base=0x7922cab000 domain_get=0x792ce40c8c assemblies=0x792ce40c98 class_from_name=0x792ce40788 method_from_name=0x792ce407b4 field_get_offset=0x792ce40e5c
+[step2] IL2CPP resolver ready
+[step3] hosts blocked
+[step4] glGetUniformLocation hook rc=0 orig=0x7cea910000
+[step4] glDrawElements hook rc=0 orig=0x7cea910030
+[step4] GL hooks done
+constructor: libpx loaded, pid=18084
+InstallThread waiting for eglSwapBuffers...
+Gui Started (eglSwapBuffers=0x7cbea67310)
+[step1] WorkerMain entered
+resolver: base=0x79316d7000 domain_get=0x793b86cc8c assemblies=0x793b86cc98 class_from_name=0x793b86c788 method_from_name=0x793b86c7b4 field_get_offset=0x793b86ce5c
+[step2] IL2CPP resolver ready
+[step3] hosts blocked
+[step4] glGetUniformLocation hook rc=0 orig=0x7cd887e000
+[step4] glDrawElements hook rc=0 orig=0x7cd887e030
+[step4] GL hooks done
+constructor: libpx loaded, pid=18608
+InstallThread waiting for eglSwapBuffers...
+Gui Started (eglSwapBuffers=0x7cbea67310)
+[step1] WorkerMain entered
+constructor: libpx loaded, pid=20359
+InstallThread waiting for eglSwapBuffers...
+Gui Started (eglSwapBuffers=0x7cbea67310)
+[step1] WorkerMain entered
+constructor: libpx loaded, pid=20495
+InstallThread waiting for eglSwapBuffers...
+Gui Started (eglSwapBuffers=0x7cbea67310)
+[step1] WorkerMain entered
+constructor: libpx loaded, pid=21082
+InstallThread waiting for eglSwapBuffers...
+Gui Started (eglSwapBuffers=0x7cbea67310)
+[step1] WorkerMain entered
+resolver: base=0x7940a3d000 domain_get=0x794abd2c8c assemblies=0x794abd2c98 class_from_name=0x794abd2788 method_from_name=0x794abd27b4 field_get_offset=0x794abd2e5c
+[step2] IL2CPP resolver ready
+[step3] hosts blocked
+[step4] glGetUniformLocation hook rc=0 orig=0x7cd934f000
+[step4] glDrawElements hook rc=0 orig=0x7cd934f030
+[step4] GL hooks done
+[step5] looking up TakeDamage (offset build OB56)
+constructor: libpx loaded, pid=22324
+InstallThread waiting for eglSwapBuffers...
+Gui Started (eglSwapBuffers=0x7cbea67310)
+[step1] WorkerMain entered
+constructor: libpx loaded, pid=22485
+InstallThread waiting for eglSwapBuffers...
+Gui Started (eglSwapBuffers=0x7cbea67310)
+[step1] WorkerMain entered
+constructor: libpx loaded, pid=24440
+InstallThread waiting for eglSwapBuffers...
+Gui Started (eglSwapBuffers=0x7cbea67310)
+[step1] WorkerMain entered
+resolver: base=0x7931234000 domain_get=0x793b3c9c8c assemblies=0x793b3c9c98 class_from_name=0x793b3c9788 method_from_name=0x793b3c97b4 field_get_offset=0x793b3c9e5c
+[step2] IL2CPP resolver ready
+[step3] hosts blocked
+[step4] glGetUniformLocation hook rc=0 orig=0x7ceb520000
+[step4] glDrawElements hook rc=0 orig=0x7ceb520030
+[step4] GL hooks done
+[step5] looking up TakeDamage (offset build OB56)
+[step5] il2cpp base=0x7931234000 TakeDamage=0x7938936190 (RVA 0x7702190)
+[step5] TakeDamage found after 0 retries: 0x7938936190
+TakeDamage hooked at 0x7938936190 rc=0 orig=0x7ceb520060
+[step6] done (offset build, OpenURL skipped)
